@@ -1,0 +1,3 @@
+﻿  prueba de exel.cpp
+C:\Users\isaac\source\repos\prueba de exel\prueba de exel\prueba de exel.cpp(44,18): warning C4566: el carácter representado por el nombre de carácter universal '\u2705' no se puede representar en la página de códigos actual (1252)
+  prueba de exel.vcxproj -> C:\Users\isaac\source\repos\prueba de exel\x64\Debug\prueba de exel.exe
